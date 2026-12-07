@@ -1,0 +1,18 @@
+[package]
+name = "laravel-rust-gdpr"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "GDPR core for Laravel for Rust: data categories (Art. 4, 9, 10), lawful bases (Art. 6) and personal data declarations on the privacy engine"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-gdpr"
+keywords = ["laravel", "gdpr", "privacy", "eu", "personal-data"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+laravel-rust-privacy = { git = "https://github.com/jeffersongoncalves/laravel-rust-privacy" }
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
