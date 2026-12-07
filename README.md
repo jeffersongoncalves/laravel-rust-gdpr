@@ -2,6 +2,10 @@
 
 # Laravel Rust GDPR
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-gdpr?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-gdpr/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-gdpr/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-gdpr/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-gdpr?style=flat-square)](LICENSE.md)
+
 GDPR (EU General Data Protection Regulation) core for [Laravel for Rust](https://laravel.com/rust): the GDPR data categories (Art. 4, 9 and 10) and lawful bases (Art. 6), typed on each personal data column, on top of the [laravel-rust-privacy](https://github.com/jeffersongoncalves/laravel-rust-privacy) engine (inventory, export, anonymization, retention, audit log, consent ledger, k-anonymity).
 
 Rust port of [jeffersongoncalves/laravel-gdpr](https://github.com/jeffersongoncalves/laravel-gdpr).
