@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-gdpr](https://github.com/jeffersongonca
 
 ```toml
 [dependencies]
-laravel-rust-gdpr = "0.1"
+jeffersongoncalves-laravel-rust-gdpr = "0.1"
 ```
 
 Register `GdprServiceProvider` instead of `PrivacyServiceProvider`: it is the same provider (models, purposes, the `privacy_*` migrations and `privacy:*` commands), keyed with `GDPR_HASH_KEY`.
